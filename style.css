@@ -160,6 +160,3 @@ footer { margin-top: 3rem; padding-bottom: 2rem; text-align: center; color: var(
   .glow, .petal { animation: none; }
   .petal { display: none; }
 }
-
-.card a { display: inline-block; margin-top: 1rem; color: var(--accent); }
-.grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); }
